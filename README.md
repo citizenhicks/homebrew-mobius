@@ -29,9 +29,14 @@ and x86-64 Linux.
 
 The Mac app is Developer ID signed and notarized.
 
-CLI, gateway and desktop **0.17.20** use protocol **106**. The desktop bundles
-its matching gateway. Remote clients and gateways must both use protocol 106.
-Users upgrading from 0.17.17 through 0.17.19 can keep their existing configuration and databases.
+The 0.18.0 CLI, desktop and gateway use wire 4 and storage 4. Upgrade remote
+clients and gateways together. For storage 3, stop the gateway, back up its
+configuration and databases, and verify the offline conversion before starting
+0.18.0. [Gateway release notes](https://github.com/citizenhicks/mobius/releases/tag/mobius-gateway-v0.18.0)
+
+For installations using the older 0.17 formats, the historical steps below
+apply to those releases.
+
 When upgrading from 0.17.14 or earlier, apply the clock setting described in the
 [0.17.15 gateway upgrade notes](https://github.com/citizenhicks/mobius/releases/tag/mobius-gateway-v0.17.15).
 
