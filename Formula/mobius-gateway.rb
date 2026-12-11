@@ -1,8 +1,8 @@
 class MobiusGateway < Formula
   desc "Headless host for möbius Bots and sessions"
   homepage "https://github.com/citizenhicks/mobius"
-  url "https://github.com/citizenhicks/mobius/releases/download/mobius-gateway-v0.18.0/mobius-gateway-0.18.0-aarch64-apple-darwin.tar.gz"
-  sha256 "dbc94a72bc87684a6fc6daa0dfdaff5b01fabc01af7b08d40143af86ebd5fad0"
+  url "https://github.com/citizenhicks/mobius/releases/download/mobius-gateway-v0.18.1/mobius-gateway-0.18.1-aarch64-apple-darwin.tar.gz"
+  sha256 "fd1b5a0f33578f356f11aae59465c0fb9407267558633a6a49fb65fc2d812a00"
   license "Apache-2.0"
 
   on_macos do
@@ -12,8 +12,8 @@ class MobiusGateway < Formula
   on_linux do
     depends_on arch: :x86_64
     on_intel do
-      url "https://github.com/citizenhicks/mobius/releases/download/mobius-gateway-v0.18.0/mobius-gateway-0.18.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6c625837baec11d0d0f794d2aecf0a2e77d24e41c9b50afe448e93850434a0b5"
+      url "https://github.com/citizenhicks/mobius/releases/download/mobius-gateway-v0.18.1/mobius-gateway-0.18.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "211af0508b39fef18459142d1abe16891405d272f523e9554539f0083642299e"
     end
   end
 
@@ -26,10 +26,10 @@ class MobiusGateway < Formula
 
   def caveats
     <<~EOS
-      Gateway 0.18.0 requires wire-4 clients and storage 4. Before upgrading a
+      Gateway 0.18.1 requires wire-4 clients and storage 4. Before upgrading a
       storage-3 installation, stop all writers, back up its configuration and
       both databases, and verify the offline conversion. See the release notes:
-        https://github.com/citizenhicks/mobius/releases/tag/mobius-gateway-v0.18.0
+        https://github.com/citizenhicks/mobius/releases/tag/mobius-gateway-v0.18.1
       Run `mobius-gateway` to open gateway setup.
       Starting a newer gateway replaces an older running gateway automatically.
       Stop a running gateway with `mobius-gateway exit` before uninstalling.
