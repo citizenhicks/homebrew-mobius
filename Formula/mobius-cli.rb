@@ -1,8 +1,8 @@
 class MobiusCli < Formula
   desc "Terminal client for möbius"
   homepage "https://github.com/citizenhicks/mobius"
-  url "https://github.com/citizenhicks/mobius/releases/download/mobius-cli-v0.18.4/mobius-0.18.4-aarch64-apple-darwin.tar.gz"
-  sha256 "b8b80f8bfcfc912986e14cd85b9dabdddd2f52e256a24a93567889c34b79682f"
+  url "https://github.com/citizenhicks/mobius/releases/download/mobius-cli-v0.18.5/mobius-0.18.5-aarch64-apple-darwin.tar.gz"
+  sha256 "fea75ddce2d9f83327ee49f7684615fbfc270aa68b1b55862ea3dc61ed4e599e"
   license "Apache-2.0"
 
   depends_on "citizenhicks/mobius/mobius-gateway"
@@ -14,8 +14,8 @@ class MobiusCli < Formula
   on_linux do
     depends_on arch: :x86_64
     on_intel do
-      url "https://github.com/citizenhicks/mobius/releases/download/mobius-cli-v0.18.4/mobius-0.18.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2546232e906cb82ac4da37a8858c546fb38bcec248c4bfae59a7fce72afa7ce9"
+      url "https://github.com/citizenhicks/mobius/releases/download/mobius-cli-v0.18.5/mobius-0.18.5-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "361d9478039e84e7315eb4594bfc865fcbc5b6589abdc7586cb9f209e14aae21"
     end
   end
 
