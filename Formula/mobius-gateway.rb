@@ -1,8 +1,8 @@
 class MobiusGateway < Formula
   desc "Headless host for möbius Bots and sessions"
   homepage "https://github.com/citizenhicks/mobius"
-  url "https://github.com/citizenhicks/mobius/releases/download/mobius-gateway-v0.18.5/mobius-gateway-0.18.5-aarch64-apple-darwin.tar.gz"
-  sha256 "eb2b878c484363a8209c21ccab54b0c647222541b49aa7fc95f1a08498d831df"
+  url "https://github.com/citizenhicks/mobius/releases/download/mobius-gateway-v0.18.6/mobius-gateway-0.18.6-aarch64-apple-darwin.tar.gz"
+  sha256 "902862a79e4aa4f465f095690f13fee10756aec2615ca4a34ca3e111d67b57c4"
   license "Apache-2.0"
 
   on_macos do
@@ -12,8 +12,8 @@ class MobiusGateway < Formula
   on_linux do
     depends_on arch: :x86_64
     on_intel do
-      url "https://github.com/citizenhicks/mobius/releases/download/mobius-gateway-v0.18.5/mobius-gateway-0.18.5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "52df51048a22f35331049bdcd98410593a24d455f236dc0edd1f05eb8a81fb58"
+      url "https://github.com/citizenhicks/mobius/releases/download/mobius-gateway-v0.18.6/mobius-gateway-0.18.6-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b0bd69c8c9156d2852c5361be61db96532a523fa39be5a46112cad6fe59c7375"
     end
   end
 
