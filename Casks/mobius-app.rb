@@ -1,6 +1,6 @@
 cask "mobius-app" do
-  version "0.20.0"
-  sha256 "5d730f836b19354e9c9df6a7645f6c5efa0ec1ccf2e54a73311e6d5082e19b46"
+  version "0.20.1"
+  sha256 "bde459ec1c82b71e6cf08ab93ee004e9dbf43e62fabca1bdc18a597f2c4fe934"
 
   url "https://github.com/citizenhicks/mobius/releases/download/mobius-desktop-v#{version}/mobius-desktop-#{version}.dmg"
   name "möbius"
